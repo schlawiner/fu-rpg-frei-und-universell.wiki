@@ -8,4 +8,4 @@ Narrator - Erzähler/in
 
 Character - Figur
 
-Beating the odds - 
+Beating the odds - es entgegen aller Wahrscheinlichkeit schaffen
