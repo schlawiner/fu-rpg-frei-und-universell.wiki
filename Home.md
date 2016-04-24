@@ -5,3 +5,5 @@ Hier findet die deutsche Übersetzung des regelleichten Rollenspiels FU von Nath
 ## Unterseiten
 
 [Konventionen und Hilfen](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Konventionen-und-Hilfen) – Details zu Absprachen und Resourcen.
+
+[Wortkompendium](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Wortkompendium) – Wortlisten
