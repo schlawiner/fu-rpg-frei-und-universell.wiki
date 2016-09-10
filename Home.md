@@ -12,4 +12,7 @@ Hier findet die deutsche Übersetzung des regelleichten Rollenspiels FU von Nath
 Spielweltmodule, Abenteuergeneratoren, …
 
 ### Spielweltmodule
-[Spielweltmodule: Einleitung](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Spielweltmodule) – Einstiegsinhalte für verschiedene Genres
+[Spielweltmodule](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Spielweltmodule) – Einstiegsinhalte für verschiedene Genres
+
+### Abenteuergeneratoren
+[Abenteuergeneratoren](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Abenteuergeneratoren) – schnell Ideen für ein Abenteuer zusammenwürfeln
