@@ -1,3 +1,11 @@
 Wir wollen es gerade Neulingen im Rollenspiel so einfach wie möglich machen, mit FU schnell in verschiedene Spielwelten einzutauchen und Geschichten zu erzählen.
 
 Dazu kam uns die Idee, kurze „Spielweltmodule“ zu schreiben, die einen schnellen Einstieg in bestimmte Genres ermöglichen.
+
+In ein Modul können gehören:
+
+- Konzeptgeneratoren für Figuren (Zufallslisten zum Kombinieren oder auswählen, zB Grimmige Thorwaler-Kriegerin, Humorvoller Zwergen-Meuchler, Hochnäsiger Halbelfen-Streuner etc.)
+- zum Genre passende Beschreiberlisten zur Inspiration für Körper, Geist, Stärke, Schwäche (eventuell unterteilt nach Figurentyp, zB Elfen sind häufig ...)
+- Beziehungsvorschläge, z.B. "X hat mir das Leben gerettet, ich stehe für immer in ihrer Schuld" oder "X und ich haben schon mal gemeinsam ein Ding gedreht, von dem keiner erfahren darf"
+- Vorschläge für genretypische Motive/Ziele
+- Genretypischer Abenteuergenerator
