@@ -9,6 +9,7 @@ Hier findet die deutsche Übersetzung des regelleichten Rollenspiels FU von Nath
 [Wortkompendium](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Wortkompendium) – Wortlisten
 
 ## Spielinhalte
+Spielweltmodule, Abenteuergeneratoren, …
 
 ### Spielweltmodule
 [Spielweltmodule: Einleitung](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Spielweltmodule) – Einstiegsinhalte für verschiedene Genres
