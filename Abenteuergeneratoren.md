@@ -9,6 +9,7 @@ Beispiel Urban Fantasy
 Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf-Mensch-Hybriden zu erschaffen und führen Verhandlungen zu einem Bündnis mit der Regierung. Das könnte zu einem Krieg mit den Vampiren führen.
  
 **Bedrohung …**
+
 1. Werwölfe
 
    1. Tri-State
@@ -35,6 +36,7 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
 
 
 **Handlung …**
+
 1. infiltrieren
 
 2. zerstören
@@ -62,6 +64,7 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
 6. verbünden
 
 **Ziel …**
+
 1. Werwölfe
 
 2. Vampire
@@ -89,6 +92,7 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
 
 
 **Konsequenz …**
+
 1. Umwälzungen
 
 2. Frieden
@@ -115,6 +119,7 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
 
 
 **Konsequenz …**
+
 1. [Platzhalter]
 
 2. [Platzhalter]
