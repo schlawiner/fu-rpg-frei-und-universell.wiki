@@ -9,6 +9,7 @@ Beispiel Urban Fantasy 01
 Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf-Mensch-Hybriden zu erschaffen und führen Verhandlungen zu einem Bündnis mit der Regierung. Das könnte zu einem Krieg mit den Vampiren führen.
  
 Beispiel Urban Fantasy 02
+
 Die Vampire von Chicago bestehlen die Regierung. Es soll ein Waffenstillstand ausgehandelt werden.
 
 **Bedrohung …**
