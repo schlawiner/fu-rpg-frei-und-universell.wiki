@@ -24,6 +24,7 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
 
    6. Einzelgänger
 
+
 2. Vampire
 
 3. Feen
@@ -33,6 +34,7 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
 5. Hexen
 
 6. Regierung
+
 
 
 **Handlung …**
@@ -61,7 +63,9 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
    6. [Platzhalter]
 
 
+
 6. verbünden
+
 
 **Ziel …**
 
@@ -91,6 +95,7 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
    6. [Platzhalter]
 
 
+
 **Konsequenz …**
 
 1. Umwälzungen
@@ -112,6 +117,7 @@ Die Tri-State-Werwölfe führen Experimente durch, um aus Einzelpersonen Werwolf
    5. [Platzhalter]
 
    6. [Platzhalter]
+
 
 5. [Platzhalter]
 
