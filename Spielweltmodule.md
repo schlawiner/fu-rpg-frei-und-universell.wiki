@@ -11,6 +11,6 @@ In ein Modul können gehören:
 - Vorschläge für genretypische Motive/Ziele
 - Genretypischer Abenteuergenerator
 
-## Modul-Gehrinsturm
+## Modul-Gehirnsturm
 - Pepper & Carrot (Webcomic, http://www.peppercarrot.com/en/static8/wiki)
 - Wormworld Saga (Webcomic, https://wormworldsaga.com)
