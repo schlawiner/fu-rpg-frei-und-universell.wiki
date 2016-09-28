@@ -12,5 +12,6 @@ In ein Modul können gehören:
 - Genretypischer Abenteuergenerator
 
 ## Modul-Gehirnsturm
-- Pepper & Carrot (Webcomic, http://www.peppercarrot.com/en/static8/wiki)
-- Wormworld Saga (Webcomic, https://wormworldsaga.com)
+- Pepper & Carrot (Webcomic, Fantasy, für Kinder geeignet – http://www.peppercarrot.com/en/static8/wiki)
+- Wormworld Saga (Webcomic, Fantasy, für Kinder geeignet – https://wormworldsaga.com)
+- Dr. Ernst Garner (Hörspiele, Grusel – http://www.hoerspielprojekt.de/audio/dr-ernst-garner-01-hexensabbat-auf-dem-brocken/)
