@@ -22,3 +22,5 @@ In ein Modul können gehören:
 ### Wormworld Saga (Webcomic, Fantasy, für Kinder geeignet – https://wormworldsaga.com)
 
 ### Dr. Ernst Garner (Hörspiele, Grusel – http://www.hoerspielprojekt.de/audio/dr-ernst-garner-01-hexensabbat-auf-dem-brocken/)
+
+### Mercy-Thompson-Universum (Romanreihe, Urban Fantasy/Horror – http://www.patriciabriggs.com/books/)
