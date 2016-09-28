@@ -1,3 +1,4 @@
+## Einleitung
 Wir wollen es gerade Neulingen im Rollenspiel so einfach wie möglich machen, mit FU schnell in verschiedene Spielwelten einzutauchen und Geschichten zu erzählen.
 
 Dazu kam uns die Idee, kurze „Spielweltmodule“ zu schreiben, die einen schnellen Einstieg in bestimmte Genres ermöglichen.
@@ -9,3 +10,7 @@ In ein Modul können gehören:
 - Beziehungsvorschläge, z.B. "X hat mir das Leben gerettet, ich stehe für immer in ihrer Schuld" oder "X und ich haben schon mal gemeinsam ein Ding gedreht, von dem keiner erfahren darf"
 - Vorschläge für genretypische Motive/Ziele
 - Genretypischer Abenteuergenerator
+
+## Modul-Gehrinsturm
+- Pepper & Carrot (Webcomic, http://www.peppercarrot.com/en/static8/wiki)
+- Wormworld Saga (Webcomic, https://wormworldsaga.com)
