@@ -12,15 +12,19 @@ In ein Modul können gehören:
 - Genretypischer Abenteuergenerator
 
 ## Modul-Gehirnsturm
-### Pepper & Carrot (Webcomic, Fantasy, für Kinder geeignet – http://www.peppercarrot.com/en/static8/wiki)
+### Pepper & Carrot
+(Webcomic, Fantasy, für Kinder geeignet – http://www.peppercarrot.com/en/static8/wiki)
 
 #### Inspiration, Material
 - http://decafbad.net/2016/06/15/pepper-and-carrot-fate-based-rpg/
 - https://yarukizerogames.com/2010/02/11/witch-quest-book-ii-release/
 - https://wilper.wordpress.com/2010/02/18/reading-witch-quest-book-ii-playing-the-game-by-tsugimi-wakiaka/
 
-### Wormworld Saga (Webcomic, Fantasy, für Kinder geeignet – https://wormworldsaga.com)
+### Wormworld Saga
+(Webcomic, Fantasy, für Kinder geeignet – https://wormworldsaga.com)
 
-### [Dr. Ernst Garner](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Spielweltmodul:-Dr.-Ernst-Garner) (Hörspiele, Grusel – http://www.hoerspielprojekt.de/audio/dr-ernst-garner-01-hexensabbat-auf-dem-brocken/)
+### [Dr. Ernst Garner](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Spielweltmodul:-Dr.-Ernst-Garner)
+(Hörspiele, Grusel – http://www.hoerspielprojekt.de/audio/dr-ernst-garner-01-hexensabbat-auf-dem-brocken/)
 
-### Mercy-Thompson-Universum (Romanreihe, Urban Fantasy/Horror – http://www.patriciabriggs.com/books/)
+### Mercy-Thompson-Universum
+(Romanreihe, Urban Fantasy/Horror – http://www.patriciabriggs.com/books/)
