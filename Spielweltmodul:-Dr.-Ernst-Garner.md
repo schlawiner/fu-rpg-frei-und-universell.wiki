@@ -95,4 +95,4 @@ Schwäche:
 #### Ausrüstung
 
 
-## NSC-Figuren(#nsc-figuren)
+## NSC-Figuren
