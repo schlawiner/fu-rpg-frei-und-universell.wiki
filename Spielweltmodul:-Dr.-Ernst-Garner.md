@@ -11,51 +11,17 @@
 
 ## Spielwelt-Hintergrund
 
-### Genre
-Grusel und Phantastik
+### Genre, Ort und Zeit
+Grusel und Phantastik. Spielt in Deutschland in der Jetztzeit. Garner wohnt in Hamburg.
 
-Spielt in Deutschland in der Jetztzeit.
-
+### Grundsätzliches
 Garner stößt im Verlauf seiner Studien immer wieder auf okkulte Vorkommnisse und Kulte. Immer wieder tauchen Andeutungen über die „Träumer“ auf, mächtige außerirdische Wesen, die mit Hilfe ihrer Anbeter wieder auf die Erde kommen wollen, um über sie zu herrschen.
 
-## Organisationen
+### Organisationen
 
 #### MEPP
 Eine Organisation, deren Leiter Conrad von Esch ist.
 
-
-
-### Ort und Zeit
-
-#### Hexensabbat auf dem Brocken
-April 2008 im Harz
-
-Mitteleuropäischer Hexenkult, geführt von Frauen. Hexensabbat an Walpurgisnacht; Klotus, "jenseits des Traums", Nekron soll beschworen und durch ein Portal auf die Erde geholt werden
-
-Die Großen Alten (hier auch: „Die Träumer“)  werden tatsächlich genannt. Ewig währender Schlummer, nach Erwachen erneut ihrer Herrschaft ausüben, greifen nach uns zwischen Träumen und Wachen (jenseits des Traums).
-
-Polizeikomissariat Bad Harzburg, Obduktionsraum, weibliches Opfer mit 21 Jahren, Stich ins Herz wie ihre Zwillingsschwester, Folter (Rücken, Schultern). Schriftzeichen auf der Stirn: Nekron oder ähnlich, Schnittte vom Kinn zum Bauch hin, immer wieder angesetztes Dreieck? Pathologe Herr Schuhmann
-
-Sanatorium Bad Harzburg: Besuch beim Patienten Ingo Stüben (Bauunternehmer); Ärztin Frau Dr. Anna Piepenberger (etwas herablassend, Anführerin des Hexenkults!); Stüben dreht nach Befragung durch, „die Sterne stehen günstig“, „drei Augen“; Gürtel des Orion (Sternbild des Osiris, drei Sterne sein Gürtel) --> Koordinaten 
-
-Schnitte ergeben eine Sternenkarte, ergeben den Ort des nächsten Hexensabbats; pro Opfer ein Stern, drei werden gebraucht.
-
-Ärztin Dr. Anna Piepenberger und der Pfleger gehören auch zum Hexenkult. Piepenberger ist die Anführerin des Kultes
-
-Alchimistenlabor im Keller: Glaskolbe, Kräuter, konservierte Tiere; Bilsenkraut, Salpeter; goldene Götzenfigur mit Tentakeln; Buch mit Rezept für Hexensalbe
-
-Bettina Hellbach und Kollege treffen im Sanatorium auf einen Pfleger ohne Augen, eines auf die Stirn gesetzt; Patronen töten den Mann nicht
-
-**„Der Goldene Fasan“**
-Hotel, Garner hat dort ein Zimmer. Geführt von der Freundin Stübens, Nadine; urige Atmosphäre, Jagdbilder, ausgestopfte Tiere
-
-Esoterischer Anhänger der Empfangsdame (Besitzerin? Freundin von Stüben?), Sanduhr in Kreis, steht für die Vergänglichkeit der Zeit: Kreis, unregelmäßiges Achteck, darin liegendes Stundenglas; die Mitglieder des Kultes tragen es als Erkennungszeichen
-
-Hexensabbat: Mitglieder meinen, sie werden zu Halbgöttern, wenn Nekron auf die Welt kommt. Sexuelle Orgie beim Öffnen des Portals, Tod von Tina soll das Portal endgültig öffnen.
-
-Die Polizei taucht auf, ein Kultmitglied (Piepenberger?) springt in die Flammen und opfert sich vergeblich, um Nekron doch in die Welt zu holen. Alle verbliebenen Kultmitglieder werden festgenommen.
-
-Friedhof, Bad Harzburg, drei Wochen später: Ein Mann, Boris Kosnitsch, erweckt Anna Piepenberger wieder zum Leben
 
 ### Klotus
 Aus „Riten und Götter“ vom Alchimisten Baltasar Quirn: Vater von Nekron, Herr der Higari [?]
@@ -165,3 +131,36 @@ Stärke:
 Schwäche:
 
 #### Ausrüstung
+
+
+## Abenteuer
+
+### Hexensabbat auf dem Brocken
+April 2008 im Harz
+
+Mitteleuropäischer Hexenkult, geführt von Frauen. Hexensabbat an Walpurgisnacht; Klotus, "jenseits des Traums", Nekron soll beschworen und durch ein Portal auf die Erde geholt werden
+
+Die Großen Alten (hier auch: „Die Träumer“)  werden tatsächlich genannt. Ewig währender Schlummer, nach Erwachen erneut ihrer Herrschaft ausüben, greifen nach uns zwischen Träumen und Wachen (jenseits des Traums).
+
+Polizeikomissariat Bad Harzburg, Obduktionsraum, weibliches Opfer mit 21 Jahren, Stich ins Herz wie ihre Zwillingsschwester, Folter (Rücken, Schultern). Schriftzeichen auf der Stirn: Nekron oder ähnlich, Schnittte vom Kinn zum Bauch hin, immer wieder angesetztes Dreieck? Pathologe Herr Schuhmann
+
+Sanatorium Bad Harzburg: Besuch beim Patienten Ingo Stüben (Bauunternehmer); Ärztin Frau Dr. Anna Piepenberger (etwas herablassend, Anführerin des Hexenkults!); Stüben dreht nach Befragung durch, „die Sterne stehen günstig“, „drei Augen“; Gürtel des Orion (Sternbild des Osiris, drei Sterne sein Gürtel) --> Koordinaten 
+
+Schnitte ergeben eine Sternenkarte, ergeben den Ort des nächsten Hexensabbats; pro Opfer ein Stern, drei werden gebraucht.
+
+Ärztin Dr. Anna Piepenberger und der Pfleger gehören auch zum Hexenkult. Piepenberger ist die Anführerin des Kultes
+
+Alchimistenlabor im Keller: Glaskolbe, Kräuter, konservierte Tiere; Bilsenkraut, Salpeter; goldene Götzenfigur mit Tentakeln; Buch mit Rezept für Hexensalbe
+
+Bettina Hellbach und Kollege treffen im Sanatorium auf einen Pfleger ohne Augen, eines auf die Stirn gesetzt; Patronen töten den Mann nicht
+
+**„Der Goldene Fasan“**
+Hotel, Garner hat dort ein Zimmer. Geführt von der Freundin Stübens, Nadine; urige Atmosphäre, Jagdbilder, ausgestopfte Tiere
+
+Esoterischer Anhänger der Empfangsdame (Besitzerin? Freundin von Stüben?), Sanduhr in Kreis, steht für die Vergänglichkeit der Zeit: Kreis, unregelmäßiges Achteck, darin liegendes Stundenglas; die Mitglieder des Kultes tragen es als Erkennungszeichen
+
+Hexensabbat: Mitglieder meinen, sie werden zu Halbgöttern, wenn Nekron auf die Welt kommt. Sexuelle Orgie beim Öffnen des Portals, Tod von Tina soll das Portal endgültig öffnen.
+
+Die Polizei taucht auf, ein Kultmitglied (Piepenberger?) springt in die Flammen und opfert sich vergeblich, um Nekron doch in die Welt zu holen. Alle verbliebenen Kultmitglieder werden festgenommen.
+
+Friedhof, Bad Harzburg, drei Wochen später: Ein Mann, Boris Kosnitsch, erweckt Anna Piepenberger wieder zum Leben
