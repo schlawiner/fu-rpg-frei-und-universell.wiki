@@ -1,22 +1,24 @@
 ## Einleitung
 
 ## Struktur
+[NSC-Figuren](#nsc-figuren)
 
-## NSC
+## NSC-Figuren(#nsc-figuren)
 
 ### Dr. Ernst Garner
 #### Konzept
-Ethnologe an der Uni Hamburg mit Zusatzabschluss in Symbolik; Anfang 30; Lehrgebiet: Kulte; „Magier“
+Ethnologe mit Zusatzabschluss in Symbolik
 
-Kultur und Sozialwissenschaft
+#### Beschreibung
+Garner ist Anfang 30 und lehrt an der Universität Hamburg „Kultur und Sozialwissenschaft“ mit dem Schwerpunkt „Kulte“. Erst ist groß, schlacksig und gutaussehend mit braunen Haaren.
 
 #### Beschreiber
 
-Körper: Schlacksig, gutaussehend, groß, braune Haare
+Körper: groß und schlacksig
 
-Geist: starkes GEdächtnis für Symbolik und ähnliches
+Geist: Gutes Gedächtnis und Erinnerungsvermögen
 
-Stärke: Symbole, Schriften, Völker
+Stärke: Symbole, Schriften, Völker, Kulte
 
 Schwäche: zartbesaitet
 
