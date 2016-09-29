@@ -3,8 +3,6 @@
 ## Struktur
 [NSC-Figuren](#nsc-figuren)
 
-## NSC-Figuren(#nsc-figuren)
-
 ### Dr. Ernst Garner
 #### Konzept
 Ethnologe mit Zusatzabschluss in Symbolik
@@ -95,3 +93,6 @@ Stärke:
 Schwäche:
 
 #### Ausrüstung
+
+
+## NSC-Figuren(#nsc-figuren)
