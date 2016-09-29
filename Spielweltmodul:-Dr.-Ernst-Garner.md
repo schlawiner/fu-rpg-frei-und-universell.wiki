@@ -23,17 +23,12 @@ Garner stößt im Verlauf seiner Studien immer wieder auf okkulte Vorkommnisse u
 Eine Organisation, deren Leiter Conrad von Esch ist.
 
 
-### Klotus
+### Träumer
+#### Klotus
 Aus „Riten und Götter“ vom Alchimisten Baltasar Quirn: Vater von Nekron, Herr der Higari [?]
 
-### Nekron
+#### Nekron
 Aus „Riten und Götter“ vom Alchimisten Baltasar Quirn: Sohn Klotus'. „Der Wächter“, hat drei rot leichtende Augen
-
-### Literatur
-
-#### „Riten und Götter“ vom Alchimisten Baltasar Quirn
-
-#### „Hexenhammer“ von Kramer
 
 
 ## NSC-Figuren
@@ -81,24 +76,29 @@ Polizeikomissar in Bad Harzburg
 
 Freund von Bettina Hellbach
 
+#### Beschreibung
+Bodenständiger Polizist, der oft von seiner Arbeit vereinnahmt wird. Mag keine Theoretiker und verliert gern mal mit Garner die Geduld, wenn der etwas ausschweifender zu Erklärungen ausholt.
+
 #### Beschreiber
 
-Körper:
+Körper: Duchtrainiert
 
-Geist: ungeduldig, praktisch veranlagt, kein Wissenschaftler, mag keine Theoretiker
+Geist: Kombinationsgabe
 
-Stärke:
+Stärke: Praktisch veranlagt
 
-Schwäche:
+Schwäche: Ungeduldig
 
 #### Ausrüstung
-
+* Gute Pistole
 
 ### Bettina Hellbach, Polizistin
-Freundin von Steffen Gottschalk
 
 #### Konzept
-Polizistin in Bad Harzburg, Freundin von Steffen Gottschalk
+Polizistin in Bad Harzburg
+
+#### Beschreibung:
+Freundin von Steffen Gottschalk
 
 #### Beschreiber
 
