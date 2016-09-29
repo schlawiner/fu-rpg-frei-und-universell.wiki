@@ -36,9 +36,6 @@ Aus „Riten und Götter“ vom Alchimisten Baltasar Quirn: Sohn Klotus'. „Der
 #### „Hexenhammer“ von Kramer
 
 
-## Abenteuer-Generator
-
-
 ## NSC-Figuren
 
 ### Dr. Ernst Garner
@@ -132,6 +129,7 @@ Schwäche:
 
 #### Ausrüstung
 
+## Abenteuer-Generator
 
 ## Abenteuer
 
