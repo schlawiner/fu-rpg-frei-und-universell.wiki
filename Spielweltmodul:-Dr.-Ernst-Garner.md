@@ -1,7 +1,16 @@
 ## Einleitung
 
 ## Struktur
+[Spielwelt-Hintergrund](#spielwelt-hintergrund)
 [NSC-Figuren](#nsc-figuren)
+[Abenteuer-Generator](#abenteuer-generator)
+
+## Spielwelt-Hintergrund
+
+## Abenteuer-Generator
+
+
+## NSC-Figuren
 
 ### Dr. Ernst Garner
 #### Konzept
@@ -93,6 +102,3 @@ Stärke:
 Schwäche:
 
 #### Ausrüstung
-
-
-## NSC-Figuren
