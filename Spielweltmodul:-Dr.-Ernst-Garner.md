@@ -1,5 +1,3 @@
-## Einleitung
-
 ## Inhaltsverzeichnis
 [Spielwelt-Hintergrund](#spielwelt-hintergrund)
 
