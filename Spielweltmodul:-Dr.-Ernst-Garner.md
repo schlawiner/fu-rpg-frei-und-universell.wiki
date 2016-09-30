@@ -1,10 +1,7 @@
 ## Inhaltsverzeichnis
 [Spielwelt-Hintergrund](#spielwelt-hintergrund)
-
 [Organisationen](#organisationen)
-
 [NSC-Figuren](#nsc-figuren)
-
 [Abenteuer-Generator](#abenteuer-generator)
 
 ## Spielwelt-Hintergrund
