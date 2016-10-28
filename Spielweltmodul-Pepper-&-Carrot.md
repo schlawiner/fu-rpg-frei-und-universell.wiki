@@ -1,3 +1,12 @@
+# Grundüberlegungen
+- Wen sollen die Spieler spielen? Wie bei Witch Quest nur junge Hexen? Auch ihre Haustiere, oder sind das NPCs? Oder auch andere Personen (erwachsene Hexen wie die Mentorinnen von Pepper)?
+- Arbeiten sie zusammen an "Missionen"? Was für Missionen würden das sein? Inspriation siehe Witch Quest, DO: Flying temple?
+- Wie regeln wir die Magie - wenn alle zaubern können, ist es dann überhaupt nötig, so etwas wie aufbrauchbare Karmapunkte zu haben, denn die dienen in anderen Systemen ja hauptsächlich zur Ausbalancierung gegenüber Nichtmagiebegabten? Allerdings gibt es in der Spielwelt schon die "magische Währung" Rea. Hm.
+
+# Magiesystem und Schulen
+Es gibt eine Reihe verschiedener Schulen, denen die Figuren angehören. Je nach Schule gibt es unterschiedliche Zauber und Fokus auf andere Elemente. Die einen machen z.B. eher Zauber, die Dinge oder tote Wesen beleben, die anderen machen viel mit Hitze/Feuer und Kochen/Brauen. 
+Wo bringen wir die "Schule" unter? Im Konzept? Soll es vorgegebene Zauberlisten geben, oder können die Hexen eigene Zauber "erfinden"? Vielleicht doch Karmapunkte im Sinne von "Stunts" - man muss FU-Punkte ausgeben, um einen Spruch zu aktivieren?
+
 # Spielfiguren aus dem Wiki als Beispiele
 
 ## Pepper
