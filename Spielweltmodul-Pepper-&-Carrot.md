@@ -5,7 +5,7 @@
 
 # Magiesystem und Schulen
 Es gibt eine Reihe verschiedener Schulen, denen die Figuren angehören. Je nach Schule gibt es unterschiedliche Zauber und Fokus auf andere Elemente. Die einen machen z.B. eher Zauber, die Dinge oder tote Wesen beleben, die anderen machen viel mit Hitze/Feuer und Kochen/Brauen. 
-Wo bringen wir die "Schule" unter? Im Konzept? Soll es vorgegebene Zauberlisten geben, oder können die Hexen eigene Zauber "erfinden"? Vielleicht doch Karmapunkte im Sinne von "Stunts" - man muss FU-Punkte ausgeben, um einen Spruch zu aktivieren?
+Wo bringen wir die "Schule" unter? Im Konzept? Soll es vorgegebene Zauberlisten geben, oder können die Hexen eigene Zauber "erfinden"? Vielleicht doch Karmapunkte im Sinne von "Stunts" - man muss FU-Punkte ausgeben, um einen Spruch zu aktivieren? Ich habe das in meinem Maus & Mystik-Hack für den Magier Maginos so gemacht: es gibt einige vorgegebene Zauber, und um sie auszusprechen muss man unterschiedliche viele Magiepunkte (1-3 "Myps" pro Spruch, blaue Kristalle), je nach "Stärke" des Zaubers. Die Stärke betrifft meist die Reichweite (wie weit etwas hoch- oder weggeschleudert werden kann, wie weit man sich teleportieren kann). FU-Punkte (hier war es "Käsestücke") gab es zusätzlich noch, die Myps waren aber in größerer Anzahl vorhanden und mussten wieder aktiv aufgeladen werden. 
 
 # Spielfiguren aus dem Wiki als Beispiele
 
