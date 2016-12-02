@@ -12,4 +12,4 @@ https://greifenklaue.wordpress.com/2016/12/01/winter-one-page-contest-2016/
 * In der Wüste
 * Auf dem Sprung
 * Vor Urzeiten
-* [Im Spukhaus](https://github.com/schlawiner/WOPC-im-Spukhaus)
+* [Im Spukhaus](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/WOPC-im-Spukhaus)
