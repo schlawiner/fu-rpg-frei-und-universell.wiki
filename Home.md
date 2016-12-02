@@ -16,3 +16,6 @@ Spielweltmodule, Abenteuergeneratoren, …
 
 ### Abenteuergeneratoren
 [Abenteuergeneratoren](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Abenteuergeneratoren) – schnell Ideen für ein Abenteuer zusammenwürfeln
+
+### WOPC 2016
+[WOPC 2016](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/WOPC) 
