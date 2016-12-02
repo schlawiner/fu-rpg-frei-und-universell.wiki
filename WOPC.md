@@ -1,6 +1,6 @@
 ## Einleitung 
 
-Der WOPC (Winter One Page Contest) wird jährlich ausgelobt und Rollenspieler sind dazu aufgefordert, zu verschiedenen Kategorien spielbare Inhalte zu Texten und/oder zu zeichnen. Die Länge ist auf eine DIN-A4-Seite begrenzt.
+Der WOPC (Winter One Page Contest) wird jährlich ausgelobt und Rollenspieler sind dazu aufgefordert, zu verschiedenen Kategorien spielbare Inhalte zu texten und/oder zu zeichnen. Die Länge ist auf eine DIN-A4-Seite begrenzt.
 
 Der Wettbewerb läuft vom 01.12.2016 bis 08.01.2017.
 
