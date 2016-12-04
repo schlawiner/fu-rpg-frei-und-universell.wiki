@@ -6,7 +6,7 @@ Die Kategorie „Im Spukhaus“ hat mich sofort angesprochen, da lässt sich doc
 * Kurzabenteuer
 * Wer hält sich im Spukhaus auf – NSC
 * gruselige Lieder/Reime über das Spukhaus
-* Generator, um Spukhäuser in verschiedenen Genres zu erstellen
+* [Spukhaus-Generator](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/WOPC-Spukhaus-Generator)
 
 ### Genres
 * Dark Fantasy
