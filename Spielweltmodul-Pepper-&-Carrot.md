@@ -38,3 +38,8 @@ Age: 14, Family: Orphaned, educated in the Squirrel's End orphanage.
 A male ginger cat 
 - curious 
 - always looking for fun and entertainment
+
+# Inspirationen für Layout und Design:
+- allgemein natürlich Bilder aus dem Fundus des P&C-Projekts: https://www.peppercarrot.com/en/static6/sources&page=artworks
+- Layout dieser D&D-Module ist hübsch, mit den von oben oder unten hineinfließenden/wogenden Illustrationen: https://dnd-5e-homebrew.tumblr.com/post/136812581995/oath-of-the-common-man-paladin-by
+- Format: ich tendiere zu DIN A4, in etwa wie eine dünne Zeitschrift
