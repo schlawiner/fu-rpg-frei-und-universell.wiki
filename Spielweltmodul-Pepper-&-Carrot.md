@@ -43,3 +43,4 @@ A male ginger cat
 - allgemein natürlich Bilder aus dem Fundus des P&C-Projekts: https://www.peppercarrot.com/en/static6/sources&page=artworks
 - Layout dieser D&D-Module ist hübsch, mit den von oben oder unten hineinfließenden/wogenden Illustrationen: https://dnd-5e-homebrew.tumblr.com/post/136812581995/oath-of-the-common-man-paladin-by
 - Format: ich tendiere zu DIN A4, in etwa wie eine dünne Zeitschrift
+- Schriften: es gibt eine ganze Reihe von im Comic verwendeten Schriften (Repo: https://github.com/Deevad/peppercarrot_fonts); mir gefällt ja die "Dämonenschrift" am besten, auch für generellen Text: https://fontlibrary.org/en/font/drukaatieburti
