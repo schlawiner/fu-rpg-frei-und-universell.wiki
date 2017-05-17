@@ -3,5 +3,5 @@
 
 - [Pepper & Carrot](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Spielweltmodul-Pepper-&-Carrot)
   - Magiesystem
-  - Zusatzregeln
+  - [Zusatzregeln](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Zusatzregeln-Pepper-&-Carrot)
   - Design- und Layoutideen
