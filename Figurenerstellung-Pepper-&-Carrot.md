@@ -3,7 +3,7 @@ Möglich sein sollte:
 - Pepper und ihre Freundinnen, und 
 - zusätzlich auch eigene ausgedachte Hexen.
 
-[Hierzu hat sich Craig Maloney schon Gedanken gemacht.](dd)
+[Hierzu hat sich Craig Maloney schon Gedanken gemacht.](https://github.com/craigmaloney/peppercarrot_fate/blob/master/characters.md)
 
 # Was man dafür braucht
 - die Freundinnen als fertige Figuren zum sofort Losspielen und als Inspiration für eigene
