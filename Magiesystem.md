@@ -13,6 +13,6 @@ Vielleicht doch Karmapunkte im Sinne von "Stunts" - man muss FU-Punkte ausgeben,
 ### Aber brauchen wir Magiepunkte wirklich?
 Wenn alle zaubern können, ist es dann überhaupt nötig, so etwas wie aufbrauchbare Karmapunkte zu haben, denn die dienen in anderen Systemen ja hauptsächlich zur Ausbalancierung gegenüber Nichtmagiebegabten. Allerdings gibt es in der Spielwelt schon die "magische Währung" Rea. Hm.
 
-### Sprüche dazulernen
+## Sprüche dazulernen
 Sollen die Figuren mit der Zeit mehr Sprüche dazulernen können? Bei Geschichten wie bei Papper & Carrot und Kikis Lieferservice geht es ja immer irgendwie um das "Coming of Age"-Thema, in dem man sich wandelt und dazulernt.
 Aber wie umsetzen - durch Kauf durch XP oder FU-Punkte? Vielleicht kann man sich FU-Punkte aufsparen, um sich dann einen schönen neuen Spruch erfinden zu können? Oder verlietet es die Spielerinnen nur dazu, immer dieselben zu benutzen ("Hammer -> alles ist Nagel"-Effekt). Wäre das überhaupt schlimm? Gibt es nicht solche und solche Spielerinnen - die einen haben eine tolle Idee und wollen darauf sparen, die anderen werden lieber im Einsatz der beschränkten Zaubersprüche kreativ.
