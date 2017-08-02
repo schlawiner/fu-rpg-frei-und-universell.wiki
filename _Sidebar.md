@@ -5,5 +5,5 @@
   - [Magiesystem](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Magiesystem)
   - [Zusatzregeln](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Zusatzregeln-Pepper-&-Carrot)
   - Beschreiberlisten
-  - Abenteuergenerator
+  - [Abenteuergenerator](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Abenteuergenerator-Pepper&Carrot)
   - Design- und Layoutideen
