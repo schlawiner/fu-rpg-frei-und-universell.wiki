@@ -1,4 +1,7 @@
 # Grundüberlegungen
+
+- Was will das Modul abbilden - welche Aspekte von Pepper & Carrot sind wichtig und sollten, mechanisch oder ihn Form der Beschreiberlisten und sowas wie "Playbooks"/Figurenstereotypen abgebildet werden? Was ist für Autor David Revoy wichtig? Was wollen die Vorlagen, wie Kikis Lieferservice, aussagen?
+
 - Wen sollen die Spieler spielen? Wie bei Witch Quest nur junge Hexen? Auch ihre Haustiere, oder sind das NPCs? Oder auch andere Personen (erwachsene Hexen wie die Mentorinnen von Pepper)?
 - Arbeiten sie zusammen an "Missionen"? Was für Missionen würden das sein? Inspriation siehe Witch Quest, DO: Flying temple?
 - Wie regeln wir die Magie - wenn alle zaubern können, ist es dann überhaupt nötig, so etwas wie aufbrauchbare Karmapunkte zu haben, denn die dienen in anderen Systemen ja hauptsächlich zur Ausbalancierung gegenüber Nichtmagiebegabten? Allerdings gibt es in der Spielwelt schon die "magische Währung" Rea. Hm.
