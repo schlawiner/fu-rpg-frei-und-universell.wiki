@@ -29,3 +29,6 @@ In ein Modul können gehören:
 
 ### Mercy-Thompson-Universum
 (Romanreihe, Urban Fantasy/Horror – http://www.patriciabriggs.com/books/)
+
+### Polis-Universum von Neal Asher
+(Romanreihe, Science-Fiction, Transhumanismus – https://de.wikipedia.org/wiki/Neal_Asher#Das_Polis-Universum)
