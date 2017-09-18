@@ -33,7 +33,7 @@ Aus „Riten und Götter“ vom Alchimisten Baltasar Quirn: Sohn Klotus'. „Der
 Ethnologe mit Zusatzabschluss in Symbolik
 
 #### Beschreibung
-Garner ist Anfang 30 und lehrt an der Universität Hamburg „Kultur und Sozialwissenschaft“ mit dem Schwerpunkt „Kulte“. Erst ist groß, schlacksig und gutaussehend mit braunen Haaren.
+Garner ist Anfang 30 und lehrt an der Universität Hamburg „Kultur- und Sozialwissenschaft“ mit dem Schwerpunkt „Kulte“. Erst ist groß, schlacksig und gutaussehend mit braunen Haaren.
 
 #### Beschreiber
 
