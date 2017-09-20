@@ -18,4 +18,4 @@ Spielweltmodule, Abenteuergeneratoren, …
 [Abenteuergeneratoren](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/Abenteuergeneratoren) – schnell Ideen für ein Abenteuer zusammenwürfeln
 
 ### WOPC 2017
-[WOPC 2017](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/WOPC) -  Winter One Page Contest 
+[WOPC 2017](https://github.com/schlawiner/fu-rpg-frei-und-universell/wiki/WOPC) -  Winter One Page Contest
