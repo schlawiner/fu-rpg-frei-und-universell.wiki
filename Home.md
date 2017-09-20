@@ -1,5 +1,5 @@
 # Willkommen im Wiki zur FU-Übersetzung!
-Hier findet die deutsche Übersetzung des regelleichten Rollenspiels FU von Nathan Russel statt.
+Hier findet die deutsche Übersetzung des regelleichten Rollenspiels FU von Nathan Russell statt.
 
 
 ## Übersetzung
