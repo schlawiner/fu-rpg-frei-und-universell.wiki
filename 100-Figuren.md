@@ -1,4 +1,5 @@
-
+# 100 Figuren für 2018
+Das sind etwa zwei pro Woche und damit etwa 8 pro Monat.
 
 Januar:
 
