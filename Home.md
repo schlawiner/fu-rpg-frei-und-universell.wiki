@@ -1,6 +1,8 @@
 # Willkommen im Wiki zur FU-Übersetzung!
 Hier findet die deutsche Übersetzung des regelleichten Rollenspiels FU von Nathan Russell statt.
 
+## [100 Figuren für 2018](100-Figuren)
+Eine Herausforderung inspiriert von Sorben
 
 ## Übersetzung
 
